@@ -44,3 +44,4 @@ service/uploads
 service/plugins
 service/custom
 service/cert
+.env
